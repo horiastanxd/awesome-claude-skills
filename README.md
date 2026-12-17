@@ -75,6 +75,7 @@ Single-purpose repos worth installing on their own.
 - [Superpowers: How I'm using coding agents in October 2025](https://blog.fsck.com/2025/10/09/superpowers/) - Jesse Vincent introducing the brainstorm-plan-implement workflow.
 - [Why Everyone Should Try Claude Skills](https://nicknisi.com/posts/claude-skills/) - Nick Nisi, practical walkthrough with three example skills.
 - [agentskills.io](https://agentskills.io) - Spec, client-implementation guide, adoption list.
+- [Grizzly Templates](https://www.grizzlytemplates.com/blog/what-are-claude-skills#meeting-skill) - How to test a meeting notes skill when a task has no owner or due date.
 
 ## Related
 
